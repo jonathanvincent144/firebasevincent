@@ -1,0 +1,6 @@
+{
+  "name": "IoT Relay Controller",
+  "description": "Dashboard web interaktif untuk memonitor sensor DHT11 (suhu/kelembapan) dan mengendalikan 4 relay menggunakan Firebase Realtime Database dan Perintah Suara.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

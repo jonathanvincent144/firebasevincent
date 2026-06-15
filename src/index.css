@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-bg: #0B0C10;
+  --color-brand-card: #1F2833;
+  --color-brand-text: #C5C6C7;
+  --color-brand-cyan: #66FCF1;
+  --color-brand-teal: #45A29E;
+}
+
+/* Custom globally useful scrollbars and focus outlines to match Elegant Dark style */
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-text);
+  }
+  
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0B0C10;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1F2833;
+    border-radius: 3px;
+    border: 1px solid #45A29E/10;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #45A29E;
+  }
+}
